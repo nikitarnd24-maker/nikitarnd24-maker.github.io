@@ -1,0 +1,235 @@
+<!DOCTYPE HTML>
+<html>
+	<head>
+		<title>Никита Романов — Портфолио | IT-разработка и Моделирование</title>
+		<meta charset="utf-8" />
+		<meta name="viewport" content="width=device-width, initial-scale=1, user-scalable=no" />
+		<link rel="stylesheet" href="assets/css/main.css" />
+		<noscript><link rel="stylesheet" href="assets/css/noscript.css" /></noscript>
+		
+	<style>
+    /* Глобальное уменьшение масштаба */
+    html { font-size: 90%; }
+
+    /* Настоящая мягкая темная тема */
+    body { 
+        background: #1c2128; 
+        color: #adbac7; 
+    } 
+    
+    /* ИСПРАВЛЕНИЕ БЕЛОЙ ВСПЫШКИ: красим родительский контейнер */
+    #main { background: #22272e !important; }
+
+    /* Панели с контентом */
+    .panel { 
+        background: #22272e !important; 
+        color: #adbac7; 
+        box-shadow: 0 10px 30px rgba(0, 0, 0, 0.3); 
+        padding: 3em !important;
+    }
+    
+    #wrapper > *:before { display: none; }
+
+    /* НАВИГАЦИЯ (ИКОНКИ): Полный минимализм */
+    #nav { background: transparent; }
+    #nav a { background: transparent !important; border: none !important; }
+    
+    #nav a:before {
+        background: transparent !important; 
+        color: #546576 !important; 
+        box-shadow: none !important;
+        border: none !important;
+        transition: all 0.3s ease;
+    }
+    
+    #nav a.active:before, #nav a:hover:before { 
+        background: transparent !important;
+        color: #539bf5 !important; 
+        text-shadow: 0 0 12px rgba(83, 155, 245, 0.4); 
+    }
+    
+    /* Заголовки */
+    h1, h2, h3, h4, h5, h6, strong { color: #cdd9e5; }
+    h1 { font-size: 2.5em; letter-spacing: -1px; }
+    h2 { font-size: 1.8em; }
+    h3 { font-size: 1.2em; }
+    
+    /* Ссылки в тексте */
+    a { 
+        color: #539bf5; 
+        border-bottom: 1px solid rgba(83, 155, 245, 0.3); 
+        text-decoration: none;
+        transition: all 0.2s;
+    }
+    a:hover { color: #79b8ff; border-bottom-color: #79b8ff; }
+
+    /* Разделительные линии */
+    hr { border-bottom: 1px solid #444c56; margin: 2em 0; }
+
+    /* Списки документов (наши карточки с PDF) */
+    ul.download-list { list-style: none; padding: 0; margin-bottom: 2em; }
+    ul.download-list li { margin-bottom: 1.2em; }
+    ul.download-list li a { display: block; padding: 1.2em; border: 1px solid #444c56; border-radius: 8px; background: #2d333b; color: #adbac7 !important; border-bottom: none !important; transition: all 0.2s ease; }
+    ul.download-list li a:hover { border-color: #539bf5; background: #323942; }
+    ul.download-list li a i { color: #539bf5; }
+    ul.download-list li a .doc-title { color: #cdd9e5; }
+    ul.download-list li a .doc-desc { color: #768390; }
+
+	
+    #home .jumplink.pic {
+        overflow: hidden !important;
+    }
+    #home .jumplink.pic img {
+        width: 100% !important;
+        height: 100% !important;
+        min-height: 250px !important; 
+        max-height: 100% !important;
+        position: absolute !important; 
+        top: 0 !important;
+        left: 0 !important;
+        object-fit: cover !important; 
+        object-position: center 15% !important; 
+    }
+</style>
+
+
+	</head>
+	<body class="is-preload">
+
+		<div id="wrapper">
+
+				<nav id="nav">
+						<a href="#" class="icon solid fa-home active"><span>Главная</span></a>
+						<a href="#work" class="icon solid fa-folder"><span>Работы</span></a>
+						<a href="#contact" class="icon solid fa-envelope"><span>Контакты</span></a>
+						<a href="https://github.com/nikitarnd24-maker" class="icon brands fa-github" target="_blank"><span>GitHub</span></a>
+					</nav>
+
+				<div id="main">
+
+						<article id="home" class="panel intro">
+								<header>
+									<h1>Никита Романов</h1>
+									<p>Инженер-разработчик | 1С & Python<br>
+									Проектирование и моделирование бизнес-систем</p>
+								</header>
+								<a href="#work" class="jumplink pic">
+									<span class="arrow icon solid fa-chevron-right"><span>Мои работы</span></span>
+									<img src="images/me.jpg" alt="Никита Романов — Инженер-разработчик" />
+								</a>
+							</article>
+
+						<article id="work" class="panel">
+								<header>
+									<h2>Мои работы и кейсы</h2>
+								</header>
+								<p>
+										Моя профессиональная цель — развиваться как руководитель IT-разработки, 
+									способный проектировать устойчивые системы и управлять жизненным циклом продукта. 
+									Ниже представлены проекты, где я применял навыки алгоритмического моделирования
+									бизнес-процессов, что напрямую отвечает задачам трека <strong>«Технологии в бизнесе»</strong> Школы ИТМО.
+								</p>
+								<section>
+									<div style="margin-bottom: 30px;">
+										<h3 style="margin-bottom: 10px;"> KvartalPlus: Модель воронки недвижимости (ВКР)</h3>
+										<p style="margin-bottom: 10px;"><strong>Стек:</strong> Python / Django / SQL</p>
+										<p style="margin-bottom: 10px;">
+												Спроектировал информационную модель и систему для агентства недвижимости, сфокусировавшись на архитектуре. 
+											Это позволило оцифровать воронку лидов через мессенджер.
+										</p>
+										<ul style="list-style-type: disc; margin-left: 20px;">
+											<li><strong>Результат:</strong> Сокращение времени реакции на запрос клиента почти в 2 раза.</li>
+											<li><strong>Ссылки:</strong> <a href="https://github.com/nikitarnd24-maker/KvartalPlus" target="_blank">Репозиторий GitHub</a> | <a href="http://kvartalplus.ru" target="_blank">Сайт проекта</a></li>
+										</ul>
+									</div>
+
+									<hr style="margin: 2em 0;" />
+
+									<div style="margin-bottom: 30px;">
+										<h3 style="margin-bottom: 10px;"> 1С: Моделирование распределения затрат ЖКХ</h3>
+										<p style="margin-bottom: 10px;"><strong>Стек:</strong> 1С:Предприятие 8</p>
+										<p style="margin-bottom: 10px;">
+											Алгоритмическое моделирование и разработка расширения для «1С: Бухгалтерия 3.0», 
+											автоматизирующего распределение затрат на обслуживание жилых домов.
+										</p>
+										<ul style="list-style-type: disc; margin-left: 20px;">
+											<li><strong>Результат:</strong> Исключены ошибки ручного расчета, ускорена подготовка отчетности.</li>
+											<li><strong>GitHub:</strong> <a href="https://github.com/nikitarnd24-maker/1c-construction-costs" target="_blank">Репозиторий расширения</a></li>
+										</ul>
+									</div>
+								</section>
+							</article>
+
+						<article id="contact" class="panel">
+								<header>
+									<h2>Контакты и документы</h2>
+								</header>
+								<p style="margin-bottom: 2em;">
+									Ниже вы можете загрузить материалы моего портфолио, подготовленные для комиссии ИТМО, 
+									и связаться со мной.
+								</p>
+
+								<h3>Материалы портфолио (PDF)</h3>
+								<ul class="download-list">
+									<li>
+										<a href="assets/docs/Romanov_N_Motivation.pdf" target="_blank">
+											<i class="icon solid fa-file-pdf"></i>
+											<div class="doc-text-container">
+												<span class="doc-title">Мотивационное письмо</span>
+												<span class="doc-desc">Обоснование выбора Школы и трека «Технологии в бизнесе».</span>
+											</div>
+										</a>
+									</li>
+									<li>
+										<a href="assets/docs/Projects_and_Research.pdf" target="_blank">
+											<i class="icon solid fa-file-code"></i>
+											<div class="doc-text-container">
+												<span class="doc-title">Детали проектов и ВКР</span>
+												<span class="doc-desc">Описание проекта и скрины системы.</span>
+											</div>
+										</a>
+									</li>
+									<li>
+										<a href="assets/docs/Achievements_and_Grades.pdf" target="_blank">
+											<i class="icon solid fa-award"></i>
+											<div class="doc-text-container">
+												<span class="doc-title">Достижения и успеваемость</span>
+												<span class="doc-desc">Характеристика с места работы, справки о среднем балле и софт-скиллах.</span>
+											</div>
+										</a>
+									</li>
+								</ul>
+
+								<hr style="margin: 2em 0;" />
+
+								<h3>Связаться со мной</h3>
+								<ul class="contact-details">
+									<li>
+										<strong>Telegram:</strong> <a href="https://t.me/RNikitaE" target="_blank">@RNikitaE</a>
+									</li>
+									<li>
+										<strong>Email:</strong> <a href="mailto:nikita.romanov.work@gmail.com">nikita.romanov.work@gmail.com</a>
+									</li>
+									<li>
+										<strong>GitHub:</strong> <a href="https://github.com/nikitarnd24-maker" target="_blank">github.com/nikitarnd24-maker</a>
+									</li>
+								</ul>
+							</article>
+					</div>
+
+				<div id="footer">
+						<ul class="copyright">
+							<li>&copy; Никита Романов. 2026.</li><li>Design: <a href="http://html5up.net">HTML5 UP</a> (Tech Edit)</li>
+						</ul>
+					</div>
+
+			</div>
+
+		<script src="assets/js/jquery.min.js"></script>
+			<script src="assets/js/browser.min.js"></script>
+			<script src="assets/js/breakpoints.min.js"></script>
+			<script src="assets/js/util.js"></script>
+			<script src="assets/js/main.js"></script>
+
+	</body>
+</html>
