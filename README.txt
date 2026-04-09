@@ -4,16 +4,16 @@
 Трек: Технологии в бизнесе.
 
     🔗 Ссылки
-   Сайт-портфолио: [nikitarnd24-maker.github.io](https://nikitarnd24-maker.github.io/)
-  Telegram: [@RNikitaE](https://t.me/RNikitaE)
+    Сайт-портфолио: [nikitarnd24-maker.github.io](https://nikitarnd24-maker.github.io/)
+   Telegram: [@RNikitaE](https://t.me/RNikitaE)
 
-## 💻 Основные проекты
- **[KvartalPlus](https://github.com/nikitarnd24-maker/KvartalPlus)** — Система автоматизации для агентства недвижимости (Python/Django).
-**[1C-Construction](https://github.com/nikitarnd24-maker/1c-construction-costs)** — Алгоритм распределения затрат ЖКХ (1С:Предприятие 8).
+    💻 Основные проекты
+    [KvartalPlus](https://github.com/nikitarnd24-maker/KvartalPlus)** — Система автоматизации для агентства недвижимости (Python/Django).
+   [1C-Construction](https://github.com/nikitarnd24-maker/1c-construction-costs)** — Алгоритм распределения затрат ЖКХ (1С:Предприятие 8).
 
-   🎓 Коротко о себе
-  Студент ПИШ ПсковГУ (средний балл 4.12).
- Староста и профорг группы с 2022 года.
-Специализируюсь на оцифровке бизнес-процессов и проектировании архитектуры систем.
+    🎓 Коротко о себе
+    Студент ПИШ ПсковГУ (средний балл 4.12).
+   Староста и профорг группы с 2022 года.
+  Специализируюсь на оцифровке бизнес-процессов и проектировании архитектуры систем.
 
 *Материалы подготовлены специально для Школы математического моделирования ИТМО.*
